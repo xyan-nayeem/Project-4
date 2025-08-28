@@ -1,0 +1,575 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  outline: none;
+  box-sizing: border-box;
+  font-family: "Lato", sans-serif;
+}
+
+ul,
+ol,
+li {
+  list-style-type: none;
+}
+
+a,
+a:hover {
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.4s;
+}
+
+ h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+  line-height: 0.8;
+}
+
+
+.navbar {
+  background: #1e1e1e;
+  padding-top: 60px;
+  padding-bottom: 30px;
+}
+
+.nav-link {
+  color: #959595;
+  padding: 0 30px !important;
+  transition: 0.3s;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #fd6f00;
+}
+
+.doit {
+  background: #FD6F00;
+  border: 1px solid gray;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 12px 40px;
+  border-radius: 8px;
+  transition: 0.4s;
+}
+
+.doit:hover {
+  background: transparent;
+  color: #fd6f00;
+}
+    /* Ekhane banner part start  */
+    #banner-part{
+      padding: 150px;
+      background-color: #1e1e1e;
+    }
+    .banner-wrapper{
+     display: flex;
+     justify-content: space-between;
+     position: relative;
+    }
+    .logo img{
+    position: absolute;
+    top: -115px;
+    right: 0;
+    }
+    .banner-text h5 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #707070;
+      padding-bottom: 20px;
+}
+   .banner-text h4{
+    font-size: 28px;
+    font-weight: 700;
+    color: #959595;
+    padding-bottom: 50px;
+}
+   .banner-text h1{
+    font-size: 70px;
+    font-weight: 700;
+    color: #CA5900;
+    padding-bottom: 30px;
+}
+.icon{
+  display: flex;
+   padding-bottom: 30px;
+}
+.icon a {
+      color:black;
+    background-color: #BABABA;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px; 
+   
+}
+.icon a:hover{
+  color: #fd6f00;
+}
+.button-flex{
+  display: flex;
+  gap: 20px;
+  padding-bottom: 150px;
+}
+.button a{
+  padding: 15px 20px;
+  font-size: 20px;
+  font-weight: 700;
+   color: #FFFF;
+   background-color: #CA5900;
+   border-radius: 10px;
+   border: 1px solid gray;
+}
+.button a:hover{
+  background: transparent;
+  color: #fd6f00;
+}
+.cv a{
+ padding: 15px 20px;
+  font-size: 20px;
+  font-weight: 700;
+   color: #FFFF;
+   background-color: #CA5900;
+   border-radius: 10px;
+   border: 1px solid gray;
+   
+}
+.cv a:hover{
+    background: transparent;
+  color: #fd6f00;
+}
+.stats-box {
+    display: flex;
+    gap: 40px;
+     background: rgba(255, 255, 255, 0.05); 
+     border-radius: 10px; 
+     padding: 20px 40px;
+     width: 530px;
+      position: relative;
+}
+
+.stat {
+
+  color: #fff;
+}
+
+.stat h2 {
+  font-size: 24px;
+  font-weight: 800;
+  color: orange;
+  margin-bottom: 30px; 
+}
+
+.stat p{
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 30px; 
+  width: 131px;
+}
+.stats-box::after {
+    position: absolute;
+    height: 1px;
+    width: 94px;
+    background-color:#959595;
+    content: "";
+    bottom: 67px;
+    right: 129px;
+    transform: rotate(90deg);
+}
+.stats-box::before {
+    position: absolute;
+    height: 1px;
+    width: 94px;
+    background-color:#959595;
+    content: "";
+    bottom: 67px;
+    left: 129px;
+    transform: rotate(90deg);
+}
+       /* ekhane banner ar kaj ses  */
+      /* Ekhon amra notun section ar kaj suro koprbo  */
+      #service{
+        padding: 150px;
+        background-color: #1e1e1e;
+      }
+      .service-text h2{
+      font-size: 40px;
+      font-weight: 700;
+      color: white;
+      text-align: center;
+      padding-bottom: 50px;
+      }
+      
+      .service-text p{
+      font-size: 20px;
+      color:#707070;
+      text-align: center;
+      padding-bottom: 100px;
+      }
+      .degine-flex{
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        padding-bottom: 30px;
+      }
+      .degine{
+        text-align: center;
+    background: rgba(255, 255, 255, 4%);
+    border-radius: 20px;
+    padding: 30px;
+    width: 30%;
+  }
+  .degine:hover{
+box-shadow: -1px 3px 15px -1px rgba(168,98,31,0.75);
+-webkit-box-shadow: -1px 3px 15px -1px rgba(168,98,31,0.75);
+-moz-box-shadow: -1px 3px 15px -1px rgba(168,98,31,0.75);
+transition: 0.4s;
+  }
+      .degine h3{
+          font-size: 24px;
+      font-weight: 700;
+      color: #CA5900;
+      align-items: center;
+      padding-top: 20px;
+      }
+      .degine p{
+          font-size: 20px;
+      font-weight: 700;
+      color: #959595;
+      align-items: center;
+      padding-top: 30px;
+      line-height: 160%;
+      }
+      /* Ekhane arekta section ses  */
+    /* Ekhon amra about section kaj suro korbo  */
+  #about-part{
+    padding: 150px;
+    background-color: #1e1e1e;
+  }
+  .About h2{
+    font-size: 40px;
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    padding-bottom: 50px;
+  }
+  .About p{
+    font-size: 20px;
+    font-weight: 500;
+    color: #707070;
+    text-align: center;
+     padding-bottom: 80px;
+  }
+  .about-wrapper{
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+    align-items: center;
+    padding-bottom: 80px;
+  }
+  .about-logo img{
+      
+  }
+  .about-text p{
+   font-size: 20px;
+   font-weight: 500;
+   line-height: 190%;
+   color: #707070;
+   padding-bottom: 50px;
+  }
+  .download a{
+     padding: 15px 20px;
+  font-size: 20px;
+  font-weight: 700;
+   color: #FFFF;
+   background-color: #CA5900;
+   border-radius: 10px;
+   border: 1px solid gray;
+  }
+    .download a:hover{
+      background: transparent;
+  color: #fd6f00;
+  }
+
+.about-icon{
+  height: 150px;
+  width: 150px;
+  border: 10px solid #CA5900;
+  border-radius: 50%;
+  position: relative;
+}
+.about-icon:hover{
+  box-shadow: -1px 3px 15px -1px rgba(168,98,31,0.75);
+-webkit-box-shadow: -1px 3px 15px -1px rgba(168,98,31,0.75);
+-moz-box-shadow: -1px 3px 15px -1px rgba(168,98,31,0.75);
+transition: 0.4s;
+scale: 1.1;
+}
+.png-logo{
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%,-50%);
+}
+.round-shape{
+  padding-top: 20px;
+  padding-bottom: 30px;
+  display: flex;
+  gap: 30px;
+  justify-content: space-between;
+}
+.about-percent h3{
+  font-size: 30px;
+  font-weight: 700;
+  color: #FD6F00;
+  padding-bottom: 15px;
+  text-align: center;
+  padding-top: 15px;
+}
+.about-percent p{
+  font-size: 24px;
+  font-weight: 700;
+  color: #959595;
+  text-align: center;
+  padding-top: 5px;
+}
+/* Ekhon notun section ar kaj suro korbo */
+#website-degine{
+  padding: 100px 0;
+  background-color: #1e1e1e;
+}
+.web-text h3{
+ font-size: 40px;
+ font-weight: 700;
+ color: #fff;
+ text-align: center;
+ padding-bottom: 40px;
+}
+.web-logo a{
+      padding: 15px 20px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #FFFF;
+    background-color: #CA5900;
+    border-radius: 10px;
+    border: 1px solid gray;
+    margin: 0 10px; 
+    
+}
+.web-logo a:hover{
+    background: transparent;
+  color: #fd6f00;
+}
+.web-logo{
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding-bottom: 50px;
+}
+.picture-flex{
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+.picture{
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+.pic-logo{
+    display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 50px;
+}
+.logo-pic{
+      display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 50px;
+}
+.picture:hover{
+     box-shadow: -3px 2px 27px -3px rgba(255,197,26,0.75);
+-webkit-box-shadow: -3px 2px 27px -3px rgba(255,197,26,0.75);
+-moz-box-shadow: -3px 2px 27px -3px rgba(255,197,26,0.75);
+transition: 0.4s;
+scale: 1.1;
+}
+/* .pic-logo:hover{
+     box-shadow: -3px 2px 27px 11px rgba(255,197,26,0.75);
+-webkit-box-shadow: -3px 2px 27px 11px rgba(255,197,26,0.75);
+-moz-box-shadow: -3px 2px 27px 11px rgba(255,197,26,0.75);
+transition: 0.4s;
+} */
+/* .logo-pic:hover{
+box-shadow: -3px 2px 27px -3px rgba(255,197,26,0.75);
+-webkit-box-shadow: -3px 2px 27px -3px rgba(255,197,26,0.75);
+-moz-box-shadow: -3px 2px 27px -3px rgba(255,197,26,0.75);
+transition: 0.4s;
+} */
+.A21-png:hover{
+  box-shadow: -3px 2px 27px -3px rgba(255,197,26,0.75);
+-webkit-box-shadow: -3px 2px 27px -3px rgba(255,197,26,0.75);
+-moz-box-shadow: -3px 2px 27px -3px rgba(255,197,26,0.75);
+transition: 0.4s;
+scale: 1.1;
+}
+.A22-png:hover{
+    box-shadow: -3px 2px 27px -3px rgba(255,197,26,0.75);
+-webkit-box-shadow: -3px 2px 27px -3px rgba(255,197,26,0.75);
+-moz-box-shadow: -3px 2px 27px -3px rgba(255,197,26,0.75);
+transition: 0.4s;
+scale: 1.1;
+}
+  /* Ekhane ekta section ses holo  */
+  /* Ekhon nottun section ar kaj suro korbo  */
+  #contact{
+    padding: 100px 0;
+    background-color: #1e1e1e;
+  }
+    .contact-text{
+      text-align: center;
+    }
+  .contact-text h2{
+    font-size: 40px;
+    font-weight: 700;
+    color: #fff;
+    padding-bottom: 30px;
+  }
+  .contact-text p{
+    font-size: 20px;
+    font-weight: 500;
+    color: #707070;
+    padding-bottom: 50px;
+  }
+.flex-role{
+  display: flex;
+  justify-content: space-between;
+}
+.my-input{
+  width: 100%;
+  padding: 20px 0;
+    border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+  background-color: #959595;
+  
+}
+.gapside{
+  padding: 70px 10px !important;
+}
+input::placeholder{
+  color: white;
+}
+.send-icon{
+ display: flex;
+ justify-content: end;
+}
+.send-icon a{
+     padding: 10px 40px;
+  font-size: 20px;
+  font-weight: 700;
+   color: #FFFF;
+   background-color: #CA5900;
+   border-radius: 10px;
+   border: 1px solid gray;
+   justify-content: end;
+}
+.send-icon a:hover{
+      background: transparent;
+  color: #fd6f00;
+}
+
+ /* ehane ekta section ar kaj ses holo  */
+ /* Ekhon notun section ar kaj suro korbo  */
+ #gami{
+  padding: 100px;
+  background-color: #1e1e1e;
+ }
+ .logo-png{
+  padding-bottom: 50px;
+ }
+ .home-logo ul {
+  display: flex;
+  justify-content:space-evenly;
+  align-items: center;
+
+ }
+  .home-logo{
+    padding-bottom: 30px;
+  }
+ .home-logo ul li a{
+  color: aliceblue;
+ }
+ .home-logo ul li a:hover{
+    color: #fd6f00;
+    transition: 0.4s;
+ }
+ .another{
+  padding-bottom: 70px;
+ }
+ .another a {
+      color:black;
+    background-color: #BABABA;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px; 
+ }
+ .another{
+  display:flex;
+  justify-content: center;
+ }
+ .another a:hover{
+   color: #fd6f00;
+    transition: 0.4s;
+    
+ }
+ .email-flex{
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  padding-bottom: 100px;
+ }
+ .email-flex h3{
+  color: #fff;
+ }
+ .email-flex p{
+  color: #fff;
+  width: 200px;
+ }
+.line-heigt{
+   height: 1px;
+    width: 525px;
+    background-color: #959595;
+    margin: 0 auto;;
+    
+}
+.end-topic p{
+  font-size: 18px;
+  font-weight: 700;
+  color: #707070;
+  padding-top: 30px;
+  text-align: center;
+}
+.end-topic span{
+  color: #FD6F00;
+}
